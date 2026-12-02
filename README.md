@@ -21,8 +21,8 @@ A repository for storing personal articles/posts.
 
 ## Author: Nikos Anifantis ✍️
 
-- Fullstack Software Engineer - I’m currently working on Angular & Node.js Application Development.
-- I write stuff at [dev.to/nikosanif](https://dev.to/nikosanif) and [nikosanif.medium.com](https://nikosanif.medium.com/)
+- Frontend Team Lead at TurinTech | Building an agentic AI platform | Agentic engineering · Fullstack TypeScript (React, Angular, Node).
+- I write about Angular, React and building with agents at [dev.to/nikosanif](https://dev.to/nikosanif) and [nikosanif.medium.com](https://nikosanif.medium.com/).
 - How to reach me: [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/nikosanif.svg?style=social&label=Follow%20nikosanif)](https://twitter.com/nikosanif) or [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=social&style=flat&logo=linkedin&labelColor=blue&label=Connect%20Nikos%20Anifantis)](https://www.linkedin.com/in/nikosanifantis/)
 
 ## License
